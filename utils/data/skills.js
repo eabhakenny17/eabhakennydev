@@ -1,6 +1,4 @@
 export const skillsData = [
-  'HTML',
-  'CSS',
   'Javascript',
   'Typescript',
   'MySQL',
@@ -8,8 +6,6 @@ export const skillsData = [
   'C#',
   'Java',
   'Python',
-  'Numpy',
-  'Pandas',
   'AWS',
   'Git',
   'Gimp',
